@@ -8,7 +8,7 @@ Easy Starter How-To:
 4. start the program
 5. hit the '10 Requests in a row' button
 * now the app starts collecting data
-7. during this you can set up the filter. 
+6. during this you can set up the filter. 
 Just type the name of the item you wanna know about
 * the app starts to request and output data every minute from now on for 10 times.
 After every request the calculated average sell price will become more and more accurate.
